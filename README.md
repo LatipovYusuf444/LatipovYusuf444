@@ -1,79 +1,94 @@
-<p><img src="assets/header.svg" width="640" alt="Yusuf Latipov, Full-Stack Developer"></p>
+<p><img src="assets/header.svg" width="640" alt="Yusuf Latipov, Full-Stack dasturchi"></p>
 
-**React · React Native · TypeScript · Node.js**
+**React · React Native · TypeScript · Node.js · NestJS · PostgreSQL**
 
-I'm a full-stack developer based in Tashkent, Uzbekistan. I build web and mobile products end to end: the interface, the API behind it, and the database underneath.
+Men Toshkentda yashaydigan full-stack dasturchiman. Veb va mobil mahsulotlarni to'liq quraman: interfeys, uning ortidagi API va ma'lumotlar bazasi. Taxminan ikki yildan beri dastur yozaman.
 
-I have been writing software for about two years, mostly through independent and team projects. My recent work is a multi-app marketplace with a NestJS backend, a React web app and a React Native mobile app. I'm looking for a team where I can work on real products, get my code reviewed, and keep growing as an engineer.
+Hozirgi asosiy ishim — **[Bazora](https://bazora.uz)**, O'zbekiston uchun onlayn marketplace.
 
-## Technical skills
+## Bazora
 
-| Area | Technologies |
+[![Bazora sayti noutbukda va mobil ilovasi telefonda](assets/bazora-cover.jpg)](https://bazora.uz)
+
+**Sayt:** [bazora.uz](https://bazora.uz)<br>
+**Holati:** sayt ishlayapti, mobil ilova App Store va Google Play'da tez orada chiqadi
+
+Bazora'da xaridor mahsulotni jonli efirda ko'radi, sotuvchidan savol so'raydi va shu yerning o'zida buyurtma beradi. Do'stlari bilan guruh bo'lib olsa, narx arzonlashadi.
+
+### Loyiha nimalardan iborat
+
+- **Mobil ilova:** xaridor va sotuvchilar uchun, bitta koddan Android va iOS
+- **Veb-sayt:** tanishtiruv sahifasi, mahsulot sahifalari va sotuvchi kabineti
+- **Admin panel:** foydalanuvchilar, sotuvchilar, mahsulotlar va shikoyatlarni boshqarish
+- **Backend:** barcha ilovalar foydalanadigan yagona REST API va ma'lumotlar bazasi
+
+### Mobil ilova
+
+![Bazora mobil ilovasi: kategoriyalar, bosh sahifa va mahsulot sahifasi](assets/bazora-ilova.jpg)
+
+### Asosiy imkoniyatlar
+
+**Xaridor uchun**
+
+- Rasmli katalog, qidiruv, filtrlar va mahsulotlarni solishtirish
+- Jonli efir, qisqa videolar va sotuvchi bilan chat
+- Do'stlar bilan guruhli xarid, aksiyalar va kuponlar
+- Savat, buyurtma berish, kuzatish va qaytarish
+- Sharhlar, sevimlilar va bildirishnomalar
+- Bir martalik kod bilan parolsiz kirish
+
+**Sotuvchi uchun**
+
+- Mahsulot, narx va qoldiqni boshqarish
+- Buyurtma, jo'natish va qaytarishlar bilan ishlash
+- Jonli efir o'tkazish, guruhli xarid va aksiyalar yaratish
+
+**Administrator uchun**
+
+- Alohida, ko'p bosqichli himoyalangan kirish
+- Sotuvchi va mahsulotlarni tekshirib tasdiqlash
+- Shikoyatlar, jonli efir va videolar nazorati
+- Tahlil va amallar tarixi
+
+### Veb-sayt
+
+[![bazora.uz sahifalari: jonli efir, guruhli xarid, vitrina va yetkazib berish](assets/bazora-sayt.jpg)](https://bazora.uz)
+
+### Ishlatilgan texnologiyalar
+
+| Qism | Texnologiyalar |
 | :-- | :-- |
-| **Frontend** | React, React Native (Expo), TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS |
-| **Backend** | Node.js, NestJS, Express, REST APIs, Python (FastAPI) |
-| **Data** | PostgreSQL, Prisma, Redis |
-| **Testing** | Vitest, Jest, Supertest |
-| **Tools** | Docker, Git, GitHub, GitHub Actions |
+| **Mobil ilova** | React Native, Expo, Expo Router, TypeScript, Zustand, TanStack Query, React Hook Form, Zod, Reanimated, Three.js |
+| **Veb-sayt va admin** | React, TypeScript, Vite, React Router, TanStack Query, React Hook Form, Zod, CSS Modules, GSAP, Lenis |
+| **Backend** | Node.js, NestJS, TypeScript, REST API, Swagger, JWT, Zod, class-validator |
+| **Ma'lumotlar bazasi** | PostgreSQL, Prisma |
+| **Jonli efir va video** | LiveKit, WebRTC, Mux, FFmpeg |
+| **Fayl va rasmlar** | S3 bilan mos xotira, Sharp |
+| **Xabarlar** | Push-bildirishnomalar, email (Nodemailer) |
+| **Xavfsizlik va kuzatuv** | Helmet, so'rovlar sonini cheklash, Pino |
+| **Testlar** | Vitest, Jest, Testing Library, Supertest |
+| **Ishga tushirish** | Docker, Docker Compose, Caddy, Git, GitHub |
 
-Each of these is used in at least one project I have worked on. Several of those projects are private, and I'm happy to walk through them in an interview.
+Ma'lumotlar bazasida 100 dan ortiq model, uchala repozitoriyda esa 490 dan ortiq test fayli bor.
 
-## Featured projects
+### Mening rolim
 
-### Bazora: marketplace platform
+Bazora'ni yagona dasturchi sifatida noldan qurganman: backend, veb-sayt, mobil ilova, ma'lumotlar bazasi va Docker. Kodning ko'p qismini mening rahbarligimda AI agentlar yozgan. Kod yopiq, lekin uni suhbatda ko'rsatib, tushuntirib bera olaman.
 
-*Private repositories · in active development*
+## AI bilan qanday ishlayman
 
-A marketplace for buyers and sellers, built as three applications that share one REST API: an Android and iOS app, a web app with seller and admin areas, and the backend.
+Kundalik ishimda **Claude Code** va **OpenAI Codex**'dan foydalanaman va buni ochiq aytaman.
 
-- Sign-in with one-time codes, and separate admin authentication with multi-factor login
-- Product catalog, cart, orders, returns, reviews and group buying
-- Seller accounts, admin moderation, chat, short videos and live streams
-- PostgreSQL schema managed through Prisma migrations, with automated tests in all three applications
+- **Arxitektura:** qaror qabul qilishdan oldin variantlarni muhokama qilish
+- **Kod yozish:** men belgilagan talablar asosida
+- **Tekshirish:** o'zgarishlarga qo'shimcha nazar tashlash
+- **Xatolarni tuzatish:** sababini topish va yechimni sinash
+- **Refaktoring va testlar:** kodni tartibga keltirish, testlar yozish
 
-**Stack:** NestJS, Prisma, PostgreSQL, React, React Native (Expo), TypeScript, Docker<br>
-**My role:** I built it from scratch as the only developer, covering the backend, web and mobile apps, database and Docker setup. AI agents wrote most of the code under my direction, as described [below](#ai-assisted-development).
+Kodning ko'p qismini AI agentlar yozadi, uni qo'lda yozilgan deb ko'rsatmayman. Mening ishim — talablarni belgilash, mahsulot va texnik qarorlarni qabul qilish, so'ng nima, qayerda va qanday o'zgarganini tekshirish. Loyihaga qo'shilgan kod uchun o'zim javobgarman.
 
-### AI Home Visualizer
+## Aloqa
 
-*Private repository · team project*
-
-A Telegram bot and mini app that shows how a room would look with different materials and finishes. Image jobs run through a queue, and a separate Python service detects objects in the photo.
-
-**Stack:** NestJS, PostgreSQL, Prisma, Redis (BullMQ), React, Python (FastAPI), Docker<br>
-**My role:** main contributor, working with one other developer
-
-### [DevShip](https://github.com/LatipovYusuf444/devship)
-
-A command-line tool that makes pushing a feature branch safer. It scans for secrets, runs the project's checks, merges the base branch, and pushes only if everything passes. It has no runtime dependencies, and its tests run on Windows, macOS and Linux.
-
-**Stack:** Node.js, Git, GitHub Actions<br>
-**My role:** sole developer, working with AI coding agents
-
-### [Tripzyy](https://github.com/LatipovYusuf444/Tripzyy)
-
-A flight search and booking interface connected to an external airline booking API. It covers one-way, round-trip and multi-city search, fare comparison and passenger details, in Uzbek, Russian and English. Online payment is not connected yet.
-
-**Stack:** React, TypeScript, Tailwind CSS, Axios · [Live site](https://tripzyy.vercel.app/)
-
-## AI-assisted development
-
-I use **Claude Code** and **OpenAI Codex** in my daily work, and I prefer to be open about it.
-
-| Activity | How I use AI agents |
-| :-- | :-- |
-| **Architecture** | Discussing options and trade-offs before I decide on an approach |
-| **Implementation** | Writing code from requirements that I define |
-| **Code review** | Getting a second look at changes before they are merged |
-| **Debugging** | Narrowing down causes and testing possible fixes |
-| **Refactoring** | Restructuring existing code in small steps |
-| **Testing** | Drafting test cases and finding gaps in coverage |
-
-**What is mine and what is AI-assisted.** In my recent projects, AI agents write most of the code, and I don't present it as written by hand. My part is to set the requirements, make the product and technical decisions, and review the result: what was changed, where, and how it works. I take responsibility for what gets merged.
-
-Commits made with Claude Code usually carry a `Co-Authored-By: Claude` line. In the Bazora repositories, that is most of them. My older repositories don't record this consistently, so a missing line there doesn't mean that no AI was used.
-
-## Contact
-
-- Email: [Ylatipov007@gmail.com](mailto:Ylatipov007@gmail.com)
-- Telegram: [@YusufDev_Uz](https://t.me/YusufDev_Uz)
+- **Sayt:** [bazora.uz](https://bazora.uz)
+- **Email:** [Ylatipov007@gmail.com](mailto:Ylatipov007@gmail.com)
+- **Telegram:** [@YusufDev_Uz](https://t.me/YusufDev_Uz)

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="150" viewBox="0 0 640 150" role="img" aria-labelledby="t">
-  <title id="t">Yusuf Latipov, Full-Stack Developer</title>
+  <title id="t">Yusuf Latipov, Full-Stack dasturchi</title>
   <rect x="0.5" y="0.5" width="639" height="149" rx="10" fill="#101413" stroke="#26302c"/>
   <rect x="36" y="42" width="3" height="66" rx="1.5" fill="#10b981"/>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="58" y="76" font-size="38" font-weight="600" fill="#f1f5f3">Yusuf Latipov</text>
-    <text x="59" y="106" font-size="20" fill="#9fb0a9">Full-Stack Developer</text>
+    <text x="59" y="106" font-size="20" fill="#9fb0a9">Full-Stack dasturchi</text>
   </g>
 </svg>
