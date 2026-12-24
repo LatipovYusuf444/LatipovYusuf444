@@ -1,177 +1,79 @@
-<div align="center">
+<p><img src="assets/header.svg" width="640" alt="Yusuf Latipov, Full-Stack Developer"></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,45:0EA5E9,100:7C3AED&text=Yusuf%20Latipov&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Frontend%20%2F%20Full%20Stack%20Developer&descAlignY=58&animation=fadeIn" width="100%" />
+**React · React Native · TypeScript · Node.js**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Salom%2C+men+Yusuf+Latipov+%F0%9F%91%8B;Zamonaviy+web+ilovalar+yarataman+%F0%9F%9A%80;React+%7C+TypeScript+%7C+Node.js;G%27oyalarni+real+mahsulotga+aylantiraman+%E2%9C%A8" alt="Typing SVG" />
+I'm a full-stack developer based in Tashkent, Uzbekistan. I build web and mobile products end to end: the interface, the API behind it, and the database underneath.
 
-<br/>
+I have been writing software for about two years, mostly through independent and team projects. My recent work is a multi-app marketplace with a NestJS backend, a React web app and a React Native mobile app. I'm looking for a team where I can work on real products, get my code reviewed, and keep growing as an engineer.
 
-<a href="https://github.com/LatipovYusuf444">
-  <img src="https://img.shields.io/badge/GitHub-LatipovYusuf444-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://yusuf-latipov-links.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Ko'rish-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="mailto:Ylatipov007@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Bog'lanish-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+## Technical skills
 
-</div>
+| Area | Technologies |
+| :-- | :-- |
+| **Frontend** | React, React Native (Expo), TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS |
+| **Backend** | Node.js, NestJS, Express, REST APIs, Python (FastAPI) |
+| **Data** | PostgreSQL, Prisma, Redis |
+| **Testing** | Vitest, Jest, Supertest |
+| **Tools** | Docker, Git, GitHub, GitHub Actions |
 
----
+Each of these is used in at least one project I have worked on. Several of those projects are private, and I'm happy to walk through them in an interview.
 
-## 👨‍💻 Men haqimda
+## Featured projects
 
-```ts
-const yusuf = {
-  ism: "Yusuf Latipov",
-  kasb: "Frontend / Full Stack Developer",
-  joylashuv: "O'zbekiston 🇺🇿",
-  asosiyStack: ["React", "TypeScript", "JavaScript", "Tailwind CSS"],
-  backend: ["Node.js", "Express", "PostgreSQL"],
-  maqsad: "Tez, zamonaviy va foydali raqamli mahsulotlar yaratish",
-};
-```
+### Bazora: marketplace platform
 
-- 🚀 Zamonaviy **web-saytlar, landing page, admin panel va biznes tizimlari** yarataman.
-- ⚛️ Asosiy yo'nalishim — **React + TypeScript** asosidagi frontend dasturlash.
-- 🧩 Backend tarafida **Node.js, Express va PostgreSQL** bilan ishlayman.
-- 🎨 UI/UX'da responsive, premium, glassmorphism va zamonaviy interfeyslarga e'tibor beraman.
-- 🤝 Freelance loyihalar va hamkorlik uchun ochiqman.
-- 📩 Bog'lanish: **Ylatipov007@gmail.com**
+*Private repositories · in active development*
 
----
+A marketplace for buyers and sellers, built as three applications that share one REST API: an Android and iOS app, a web app with seller and admin areas, and the backend.
 
-## 🛠 Texnologiyalarim
+- Sign-in with one-time codes, and separate admin authentication with multi-factor login
+- Product catalog, cart, orders, returns, reviews and group buying
+- Seller accounts, admin moderation, chat, short videos and live streams
+- PostgreSQL schema managed through Prisma migrations, with automated tests in all three applications
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite,nodejs,express,postgres,prisma,git,github,vercel,vscode,figma&perline=8" />
-</div>
+**Stack:** NestJS, Prisma, PostgreSQL, React, React Native (Expo), TypeScript, Docker<br>
+**My role:** I built it from scratch as the only developer, covering the backend, web and mobile apps, database and Docker setup. AI agents wrote most of the code under my direction, as described [below](#ai-assisted-development).
 
-<br/>
+### AI Home Visualizer
 
-<div align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/TailwindCSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Node.js-1F2937?style=for-the-badge&logo=node.js&logoColor=6DA55F" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-</div>
+*Private repository · team project*
 
----
+A Telegram bot and mini app that shows how a room would look with different materials and finishes. Image jobs run through a queue, and a separate Python service detects objects in the photo.
 
-## 🚀 Tanlangan loyihalarim
+**Stack:** NestJS, PostgreSQL, Prisma, Redis (BullMQ), React, Python (FastAPI), Docker<br>
+**My role:** main contributor, working with one other developer
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [DevShip](https://github.com/LatipovYusuf444/devship)
 
-### 🧾 YePost
-POS / savdo va ombor boshqaruvi tizimi.
+A command-line tool that makes pushing a feature branch safer. It scans for secrets, runs the project's checks, merges the base branch, and pushes only if everything passes. It has no runtime dependencies, and its tests run on Windows, macOS and Linux.
 
-`React` `TypeScript` `Tailwind` `REST API`
+**Stack:** Node.js, Git, GitHub Actions<br>
+**My role:** sole developer, working with AI coding agents
 
-[🔗 Repozitoriyni ko'rish](https://github.com/LatipovYusuf444/YePost)
+### [Tripzyy](https://github.com/LatipovYusuf444/Tripzyy)
 
-</td>
-<td width="50%" valign="top">
+A flight search and booking interface connected to an external airline booking API. It covers one-way, round-trip and multi-city search, fare comparison and passenger details, in Uzbek, Russian and English. Online payment is not connected yet.
 
-### ✈️ Tripzy
-Sayohat va turizm yo'nalishidagi zamonaviy web loyiha.
+**Stack:** React, TypeScript, Tailwind CSS, Axios · [Live site](https://tripzyy.vercel.app/)
 
-`React` `TypeScript` `Responsive UI`
+## AI-assisted development
 
-[🔗 Repozitoriyni ko'rish](https://github.com/LatipovYusuf444/Tripzyy)
+I use **Claude Code** and **OpenAI Codex** in my daily work, and I prefer to be open about it.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+| Activity | How I use AI agents |
+| :-- | :-- |
+| **Architecture** | Discussing options and trade-offs before I decide on an approach |
+| **Implementation** | Writing code from requirements that I define |
+| **Code review** | Getting a second look at changes before they are merged |
+| **Debugging** | Narrowing down causes and testing possible fixes |
+| **Refactoring** | Restructuring existing code in small steps |
+| **Testing** | Drafting test cases and finding gaps in coverage |
 
-### 🛫 AviaBilet
-Aviachipta va sayohat xizmatlari uchun frontend loyiha.
+**What is mine and what is AI-assisted.** In my recent projects, AI agents write most of the code, and I don't present it as written by hand. My part is to set the requirements, make the product and technical decisions, and review the result: what was changed, where, and how it works. I take responsibility for what gets merged.
 
-`React` `UI/UX` `Web Development`
+Commits made with Claude Code usually carry a `Co-Authored-By: Claude` line. In the Bazora repositories, that is most of them. My older repositories don't record this consistently, so a missing line there doesn't mean that no AI was used.
 
-[🔗 Repozitoriyni ko'rish](https://github.com/LatipovYusuf444/AviaBilet)
+## Contact
 
-</td>
-<td width="50%" valign="top">
-
-### 💼 Projects Portfolio
-Loyihalarim jamlangan portfolio.
-
-`Portfolio` `Frontend` `Web Projects`
-
-[🔗 Repozitoriyni ko'rish](https://github.com/LatipovYusuf444/Projects-Portfolio)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub statistikasi
-
-<div align="center">
-
-<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LatipovYusuf444&theme=github_dark" />
-
-<br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LatipovYusuf444&theme=github_dark" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LatipovYusuf444&theme=github_dark" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=LatipovYusuf444&theme=github-dark-blue&hide_border=true&border_radius=12&locale=en" />
-
-</div>
-
----
-
-## 📈 Faollik grafigi
-
-<div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=LatipovYusuf444&bg_color=0d1117&color=38bdf8&line=7c3aed&point=ffffff&area=true&hide_border=true" />
-</div>
-
----
-
-## 🎯 Hozirgi maqsadlarim
-
-- ⚡ Frontend bo'yicha bilimlarni yanada chuqurlashtirish
-- 🧠 Node.js backend va tizim arxitekturasini kuchaytirish
-- 🏗 Real biznes muammolarini yechadigan full-stack loyihalar yaratish
-- 🌍 Xalqaro loyihalar va kuchli developer jamoalar bilan ishlash
-
----
-
-## 🤝 Men bilan bog'lanish
-
-<div align="center">
-
-<a href="mailto:Ylatipov007@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Ylatipov007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/LatipovYusuf444">
-  <img src="https://img.shields.io/badge/GitHub-@LatipovYusuf444-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://yusuf-latipov-links.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-yusuf--latipov--links-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-<br/><br/>
-
-### 💬 Yangi loyiha yoki hamkorlik g'oyangiz bormi?
-**Bog'laning — birgalikda zamonaviy mahsulot yaratamiz. 🚀**
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=LatipovYusuf444&label=Profil%20ko'rishlar&color=0ea5e9&style=for-the-badge" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:7C3AED,50:0EA5E9,100:0D1117&section=footer" width="100%" />
-
-</div>
+- Email: [Ylatipov007@gmail.com](mailto:Ylatipov007@gmail.com)
+- Telegram: [@YusufDev_Uz](https://t.me/YusufDev_Uz)
